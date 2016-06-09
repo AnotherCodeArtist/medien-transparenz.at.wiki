@@ -10,17 +10,17 @@ The main reason is, that it is handy to have the full name of the federal state 
 ## Steps in OpenRefine
 1. Create a project in OpenRefine
 2. Remove columns: Ort, gültig ab, gültig bis, NamePLZTyp, intern_extern, adressierbar, Postfach (Edit column - Remove this column). The list has now two columns. The first column is the zip code, the second column is the abbreviation of the federal state.
-3. Click edit within the cell of an abbreviation and replace it by the full name of the federal state. Do not forget to apply the change to all identical cells. See the table for matching abbreviation with federal state.
+3. Click edit within the cell of an abbreviation and replace it by the full name of the federal state in English. Do not forget to apply the change to all identical cells. See the table for matching abbreviation with federal state.
 4. Export the list as csv. 
 
 | Abbreviation 	| Federal State    	|
 |--------------	|------------------	|
 | B            	| Burgenland       	|
-| K            	| Kärnten          	|
-| N            	| Niederösterreich 	|
-| O            	| Oberösterreich   	|
+| K            	| Carinthia          	|
+| N            	| Lower Austria 	|
+| O            	| Upper Austria 	|
 | Sa           	| Salzburg         	|
-| St           	| Steiermark       	|
-| T            	| Tirol            	|
+| St           	| Styria       	        |
+| T            	| Tyrol            	|
 | V            	| Vorarlberg       	|
-| W            	| Wien             	|
+| W            	| Vienna             	|
